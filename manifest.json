@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_popup": "popup/popup.html",
+      "default_title": "Trading robot for quotex"
+   },
+   "background": {
+      "service_worker": "service-worker.js"
+   },
+   "content_scripts": [ {
+      "css": [ "css/style.css" ],
+      "js": [ "css/jquery-3.6.0.min.js", "css/jquery-ui.js", "main/dom-resolver.js", "main/content.js", "main/loadpage.js", "main/deal.js", "main/buyvip.js", "main/aianalys.js", "site.js" ],
+      "matches": [ "https://quotex.com/*", "https://qxbroker.com/*", "https://market-qx.pro/*", "https://market.qx.trade/*", "https://broker-qx.pro/*", "https://market-qx.trade/*", "https://market-qx.info/*" ]
+   } ],
+   "description": "Q-BOT Trading robot for quotex",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "logo/logo-128.png",
+      "16": "logo/logo-16.png",
+      "48": "logo/logo-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsnsIChDiUfC9kFrHRe3iD4X0s2ESU2xQucFqZiNCHybPw32lqcUpbiaX0kd0NO27HgVUVob2aHPJ/cnPJu9yaKkEeUFdZkmrqQPaR/XFgJKuaxug34NozLe+rG6M3laqSlYZabYWksE/Gu0FoiqZ6kxL+SMUxBvLjc/L+0n2yTFe4w5yfbss2nZv2hMiRP+/l9T785mE0jYPPZzZ3wxgYJ46dJLN/jtBI8dhlSegpWkJGasF4gyodGKsrD1heDMe2qju/qKr6Fpy8w3peipqk4fPQtOopBqWhUHocLm/TSKsw0XqfWn0XHzRjb3uUeIt6m9twE8UFkg6C39Jx1b1zQIDAQAB",
+   "manifest_version": 3,
+   "name": "Q-bot 2.0",
+   "options_page": "settings/settings.html",
+   "permissions": [ "activeTab", "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "3.8.4",
+   "web_accessible_resources": [ {
+      "matches": [ "https://quotex.com/*", "https://qxbroker.com/*", "https://market-qx.pro/*", "https://market.qx.trade/*", "https://broker-qx.pro/*", "https://market-qx.trade/*", "https://market-qx.info/*" ],
+      "resources": [ "css/font/*.ttf", "css/font/*.woff", "css/font/*.woff2" ]
+   } ]
+}
